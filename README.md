@@ -6,33 +6,41 @@ Meu nome é Ryan Victor, sou estudante do curso de ciência da computação na U
 
 ---
 
-### Linguagem  
+### Linguagem
 
-<img 
-    align="left" 
-    alt="Python" 
+<img
+    align="left"
+    alt="Python"
     title="Python"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
+    width="30px"
+    style="padding-right: 10px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"
 />
-<img 
-    align="left" 
-    alt="Java" 
+<img
+    align="left"
+    alt="Java"
     title="Java"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original-wordmark.svg" 
+    width="30px"
+    style="padding-right: 10px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original-wordmark.svg"
+/>
+<img
+    align="left"
+    alt="C"
+    title="C"
+    width="30px"
+    style="padding-right: 10px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg"
 />
 <img 
-    align="left" 
+    align="left"
     alt="HTML"
-    title="HTML" 
-    width="30px" 
-    style="padding-right: 15px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
+    title="HTML"
+    width="30px"
+    style="padding-right: 15px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg"
 />
-<img 
+<img
     align="left"
     alt="Clojure"
     title="Clojure"
@@ -41,15 +49,14 @@ Meu nome é Ryan Victor, sou estudante do curso de ciência da computação na U
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/clojure/clojure-original.svg"
 />
 
-<img 
-    align="left" 
-    alt="Git" 
+<img
+    align="left"
+    alt="Git"
     title="Git"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
+    width="30px"
+    style="padding-right: 10px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg"
 />
 
 <br/>
 <br/>
-
